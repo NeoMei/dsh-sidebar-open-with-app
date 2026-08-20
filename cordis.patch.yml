@@ -1,0 +1,4 @@
+# dsh-sidebar-open-with-app bundle layer: inserts the plugin row.
+- insert:
+    - id: dsh-sidebar-open-with-app
+      name: 'dsh-sidebar-open-with-app'
